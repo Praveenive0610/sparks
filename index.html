@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sparks</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'sparks-gray-100': '#f1f1f1',
+              'sparks-gray-200': '#e2e2e2',
+              'sparks-gray-300': '#c7c7c7',
+              'sparks-gray-400': '#acacac',
+              'sparks-gray-500': '#888888',
+              'sparks-gray-600': '#666666',
+              'sparks-gray-700': '#4a3a3a',
+              'sparks-gray-800': '#3a2a2a',
+              'sparks-gray-900': '#2a1f1f',
+              'sparks-red': '#ff4a4a',
+              'sparks-bg': '#1f1414',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-sparks-bg text-sparks-gray-100 font-sans">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

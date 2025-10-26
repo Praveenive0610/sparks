@@ -1,0 +1,5 @@
+{
+  "name": "Sparks",
+  "description": "A sleek, responsive chat application that acts as a clone of Sparks, allowing users to interact with Google's generative AI. It features real-time streaming responses and a clean, modern user interface.",
+  "requestFramePermissions": []
+}
